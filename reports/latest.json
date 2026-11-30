@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "count": 260,
+  "date": "2026-11-30",
+  "count": 262,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -1227,7 +1227,7 @@
     {
       "repository": "izoko",
       "github_url": "https://github.com/uzzirulzz-cyber/izoko",
-      "size_kb": 25051,
+      "size_kb": 25320,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2052,7 +2052,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 301,
+      "size_kb": 305,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2228,6 +2228,17 @@
     {
       "repository": "Playbeatdigital01",
       "github_url": "https://github.com/uzzirulzz-cyber/Playbeatdigital01",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "playbeatdigital01a",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeatdigital01a",
       "size_kb": 0,
       "manifest": false,
       "readme": false,
@@ -2476,6 +2487,17 @@
       "test_indicator": false,
       "deploy_workflow_indicator": false,
       "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "sf1212",
+      "github_url": "https://github.com/uzzirulzz-cyber/sf1212",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
       "sale_ready": "NO - requires human verification"
     },
     {
