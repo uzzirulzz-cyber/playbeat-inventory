@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "count": 262,
+  "date": "2026-12-04",
+  "count": 264,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -895,6 +895,17 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "digitalworld",
+      "github_url": "https://github.com/uzzirulzz-cyber/digitalworld",
+      "size_kb": 300,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": true,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "docs",
       "github_url": "https://github.com/uzzirulzz-cyber/docs",
       "size_kb": 6391,
@@ -908,7 +919,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 48963,
+      "size_kb": 48982,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2052,7 +2063,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 334,
+      "size_kb": 340,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2239,6 +2250,17 @@
     {
       "repository": "playbeatdigital01a",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeatdigital01a",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "playbeatdigitalworldstream",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeatdigitalworldstream",
       "size_kb": 0,
       "manifest": false,
       "readme": false,
