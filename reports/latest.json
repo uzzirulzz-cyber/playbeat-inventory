@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "count": 264,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
@@ -919,7 +919,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 48982,
+      "size_kb": 25431,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2063,7 +2063,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 340,
+      "size_kb": 354,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2525,7 +2525,7 @@
     {
       "repository": "sf2322",
       "github_url": "https://github.com/uzzirulzz-cyber/sf2322",
-      "size_kb": 8527,
+      "size_kb": 8529,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
