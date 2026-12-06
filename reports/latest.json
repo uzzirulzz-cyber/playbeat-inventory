@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "count": 264,
+  "date": "2026-12-06",
+  "count": 265,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -919,7 +919,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 25431,
+      "size_kb": 36272,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2050,6 +2050,17 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "playbeat-digital-live",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeat-digital-live",
+      "size_kb": 16966,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "PlayBeat-Digital-Storefrontfgb",
       "github_url": "https://github.com/uzzirulzz-cyber/PlayBeat-Digital-Storefrontfgb",
       "size_kb": 2560,
@@ -2063,7 +2074,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 354,
+      "size_kb": 371,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
