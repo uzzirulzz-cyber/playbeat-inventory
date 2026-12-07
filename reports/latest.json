@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "count": 265,
+  "date": "2026-12-07",
+  "count": 271,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -620,6 +620,17 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "control-",
+      "github_url": "https://github.com/uzzirulzz-cyber/control-",
+      "size_kb": 282,
+      "manifest": false,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "Create",
       "github_url": "https://github.com/uzzirulzz-cyber/Create",
       "size_kb": 0,
@@ -919,7 +930,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 36272,
+      "size_kb": 36329,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2028,6 +2039,28 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "playbeat-admin-api-phase1",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeat-admin-api-phase1",
+      "size_kb": 18,
+      "manifest": false,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "playbeat-admin-console",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeat-admin-console",
+      "size_kb": 287,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "playbeat-crm-platform",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-crm-platform",
       "size_kb": 3773,
@@ -2072,9 +2105,20 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "playbeat-frontend-meta",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeat-frontend-meta",
+      "size_kb": 324,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 371,
+      "size_kb": 228,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2426,6 +2470,28 @@
     {
       "repository": "qworker",
       "github_url": "https://github.com/uzzirulzz-cyber/qworker",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "react-admin",
+      "github_url": "https://github.com/uzzirulzz-cyber/react-admin",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "react-admin-",
+      "github_url": "https://github.com/uzzirulzz-cyber/react-admin-",
       "size_kb": 0,
       "manifest": false,
       "readme": false,
