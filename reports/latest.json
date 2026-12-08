@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "count": 271,
+  "date": "2026-12-08",
+  "count": 274,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -917,6 +917,28 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "digitalworld1",
+      "github_url": "https://github.com/uzzirulzz-cyber/digitalworld1",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "digitalworlda1",
+      "github_url": "https://github.com/uzzirulzz-cyber/digitalworlda1",
+      "size_kb": 0,
+      "manifest": false,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "docs",
       "github_url": "https://github.com/uzzirulzz-cyber/docs",
       "size_kb": 6391,
@@ -930,7 +952,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 36329,
+      "size_kb": 38062,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2118,7 +2140,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 228,
+      "size_kb": 239,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2173,11 +2195,11 @@
     {
       "repository": "playbeat.live",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat.live",
-      "size_kb": 283,
+      "size_kb": 318,
       "manifest": true,
       "readme": false,
       "test_indicator": false,
-      "deploy_workflow_indicator": false,
+      "deploy_workflow_indicator": true,
       "completion": "UNVERIFIED",
       "sale_ready": "NO - requires human verification"
     },
@@ -2253,6 +2275,17 @@
       "size_kb": 406,
       "manifest": true,
       "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "playbeatarenaasia",
+      "github_url": "https://github.com/uzzirulzz-cyber/playbeatarenaasia",
+      "size_kb": 12172,
+      "manifest": false,
+      "readme": true,
       "test_indicator": false,
       "deploy_workflow_indicator": false,
       "completion": "UNVERIFIED",
