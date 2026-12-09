@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "count": 274,
+  "date": "2026-12-09",
+  "count": 277,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -952,7 +952,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 38062,
+      "size_kb": 38100,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -998,6 +998,17 @@
       "github_url": "https://github.com/uzzirulzz-cyber/estate",
       "size_kb": 6613,
       "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "estelerestate",
+      "github_url": "https://github.com/uzzirulzz-cyber/estelerestate",
+      "size_kb": 294,
+      "manifest": false,
       "readme": true,
       "test_indicator": false,
       "deploy_workflow_indicator": false,
@@ -1084,7 +1095,7 @@
     {
       "repository": "full",
       "github_url": "https://github.com/uzzirulzz-cyber/full",
-      "size_kb": 56706,
+      "size_kb": 56753,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -1431,6 +1442,17 @@
       "test_indicator": false,
       "deploy_workflow_indicator": false,
       "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "listproperties",
+      "github_url": "https://github.com/uzzirulzz-cyber/listproperties",
+      "size_kb": 238,
+      "manifest": false,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
       "sale_ready": "NO - requires human verification"
     },
     {
@@ -2140,7 +2162,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 239,
+      "size_kb": 249,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2283,7 +2305,7 @@
     {
       "repository": "playbeatarenaasia",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeatarenaasia",
-      "size_kb": 12172,
+      "size_kb": 12226,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -2482,6 +2504,17 @@
       "repository": "ppp",
       "github_url": "https://github.com/uzzirulzz-cyber/ppp",
       "size_kb": 51435,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "property-atlas",
+      "github_url": "https://github.com/uzzirulzz-cyber/property-atlas",
+      "size_kb": 286,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2745,7 +2778,7 @@
     {
       "repository": "tracker",
       "github_url": "https://github.com/uzzirulzz-cyber/tracker",
-      "size_kb": 752,
+      "size_kb": 771,
       "manifest": true,
       "readme": false,
       "test_indicator": false,
