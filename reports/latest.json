@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "count": 277,
+  "date": "2026-12-10",
+  "count": 279,
   "method": "Metadata/file-presence triage only. No build, tests, ownership or legal transfer verified.",
   "repositories": [
     {
@@ -952,7 +952,7 @@
     {
       "repository": "ebuzz",
       "github_url": "https://github.com/uzzirulzz-cyber/ebuzz",
-      "size_kb": 38100,
+      "size_kb": 38513,
       "manifest": false,
       "readme": true,
       "test_indicator": false,
@@ -1282,7 +1282,7 @@
     {
       "repository": "izoko",
       "github_url": "https://github.com/uzzirulzz-cyber/izoko",
-      "size_kb": 25320,
+      "size_kb": 25510,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -1431,6 +1431,17 @@
       "test_indicator": false,
       "deploy_workflow_indicator": false,
       "completion": "EMPTY",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
+      "repository": "Leadpulse21",
+      "github_url": "https://github.com/uzzirulzz-cyber/Leadpulse21",
+      "size_kb": 1001,
+      "manifest": true,
+      "readme": true,
+      "test_indicator": false,
+      "deploy_workflow_indicator": false,
+      "completion": "UNVERIFIED",
       "sale_ready": "NO - requires human verification"
     },
     {
@@ -2162,7 +2173,7 @@
     {
       "repository": "playbeat-inventory",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeat-inventory",
-      "size_kb": 249,
+      "size_kb": 270,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
@@ -2446,6 +2457,17 @@
       "sale_ready": "NO - requires human verification"
     },
     {
+      "repository": "Playbeatstore",
+      "github_url": "https://github.com/uzzirulzz-cyber/Playbeatstore",
+      "size_kb": 16618,
+      "manifest": true,
+      "readme": false,
+      "test_indicator": false,
+      "deploy_workflow_indicator": true,
+      "completion": "UNVERIFIED",
+      "sale_ready": "NO - requires human verification"
+    },
+    {
       "repository": "playbeattech",
       "github_url": "https://github.com/uzzirulzz-cyber/playbeattech",
       "size_kb": 2848,
@@ -2712,7 +2734,7 @@
     {
       "repository": "storefulhistorylnew",
       "github_url": "https://github.com/uzzirulzz-cyber/storefulhistorylnew",
-      "size_kb": 13732,
+      "size_kb": 13795,
       "manifest": true,
       "readme": true,
       "test_indicator": false,
