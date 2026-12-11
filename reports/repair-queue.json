@@ -1,5 +1,5 @@
 {
-  "source_audit_date": "2026-12-10",
+  "source_audit_date": "2026-12-11",
   "total_manifest_candidates": 161,
   "note": "Priority scores are not percent complete. Duplicates, builds, correctness and rights remain unverified.",
   "candidates": [
@@ -340,18 +340,6 @@
       "sale_ready": false
     },
     {
-      "repository": "Leadpulse21",
-      "github_url": "https://github.com/uzzirulzz-cyber/Leadpulse21",
-      "priority_score_not_completion": 55,
-      "triage_band": "HIGH_PRIORITY",
-      "status": "UNVERIFIED",
-      "known_gaps": "VERIFY_TEST_SUITE_AND_RUN_CRITICAL_FLOWS;VERIFY_DEPLOYMENT_AND_CONFIG;BUILD_AND_AUTH_CHECK;SECRET_SCAN;OWNERSHIP_AND_LICENSE_REVIEW;VERIFY_DUPLICATES",
-      "risk_flags": "",
-      "next_step": "Build in isolated CI; fix failures on reviewed branch; verify demo and rights before listing",
-      "build_verified": false,
-      "sale_ready": false
-    },
-    {
       "repository": "MagxTV-sports-streaming-w",
       "github_url": "https://github.com/uzzirulzz-cyber/MagxTV-sports-streaming-w",
       "priority_score_not_completion": 55,
@@ -642,6 +630,18 @@
     {
       "repository": "sf2322",
       "github_url": "https://github.com/uzzirulzz-cyber/sf2322",
+      "priority_score_not_completion": 55,
+      "triage_band": "HIGH_PRIORITY",
+      "status": "UNVERIFIED",
+      "known_gaps": "VERIFY_TEST_SUITE_AND_RUN_CRITICAL_FLOWS;VERIFY_DEPLOYMENT_AND_CONFIG;BUILD_AND_AUTH_CHECK;SECRET_SCAN;OWNERSHIP_AND_LICENSE_REVIEW;VERIFY_DUPLICATES",
+      "risk_flags": "",
+      "next_step": "Build in isolated CI; fix failures on reviewed branch; verify demo and rights before listing",
+      "build_verified": false,
+      "sale_ready": false
+    },
+    {
+      "repository": "spcialenversion",
+      "github_url": "https://github.com/uzzirulzz-cyber/spcialenversion",
       "priority_score_not_completion": 55,
       "triage_band": "HIGH_PRIORITY",
       "status": "UNVERIFIED",
